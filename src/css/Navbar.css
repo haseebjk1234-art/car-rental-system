@@ -1,0 +1,71 @@
+.navbar{
+height:70px;
+background:linear-gradient(90deg,#1E3C72,#2A5298);
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 50px;
+color:white;
+}
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:20px;
+font-weight:bold;
+letter-spacing:1px;
+}
+.logo span{
+font-size:28px;
+margin-right:8px;
+color:white;
+}
+.nav-links{
+display:flex;
+align-items:center;
+gap:25px;
+}
+.nav-links a{
+text-decoration:none;
+color:white;
+font-size:15px;
+}
+.login-btn{
+background:#ff9800;
+border:none;
+padding:10px 22px;
+border-radius:25px;
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+.profile{
+display:flex;
+align-items:center;
+gap:15px;
+}
+.profile button{
+background:#ff9800;
+border:none;
+color:white;
+padding:8px 15px;
+border-radius:20px;
+cursor:pointer;
+}
+.back-btn{
+width:40px;
+height:40px;
+border:none;
+border-radius:50%;
+background:rgba(255,255,255,.15);
+color:white;
+font-size:20px;
+cursor:pointer;
+display:flex;
+justify-content:center;
+align-items:center;
+transition:.3s;
+}
+.back-btn:hover{
+background:#FF9800;
+}

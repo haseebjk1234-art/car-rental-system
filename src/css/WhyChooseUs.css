@@ -1,0 +1,73 @@
+.why-section{
+padding:70px 8%;
+background:#F5F7FA;
+}
+.why-section h2{
+text-align:center;
+font-size:40px;
+color:#1E3C72;
+margin-bottom:10px;
+}
+.subtitle{
+text-align:center;
+color:#777;
+margin-bottom:40px;
+font-size:17px;
+}
+.why-list{
+display:flex;
+flex-direction:column;
+gap:22px;
+}
+.why-card{
+background:white;
+padding:22px;
+border-radius:22px;
+display:flex;
+align-items:center;
+box-shadow:0 8px 22px rgba(0,0,0,.08);
+transition:.35s;
+}
+.why-card:hover{
+transform:translateY(-6px);
+}
+.why-icon{
+width:70px;
+height:70px;
+border-radius:18px;
+background:linear-gradient(135deg,#1E3C72,#2A5298);
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:32px;
+color:white;
+margin-right:22px;
+}
+.why-content{
+flex:1;
+}
+.why-content h3{
+color:#1E3C72;
+font-size:23px;
+margin-bottom:8px;
+}
+.why-content p{
+color:#666;
+line-height:1.7;
+}
+.tick{
+font-size:28px;
+color:#FF9800;
+}
+@media(max-width:700px){
+.why-card{
+flex-direction:column;
+text-align:center;
+}
+.why-icon{
+margin:0 0 20px;
+}
+.tick{
+margin-top:20px;
+}
+}

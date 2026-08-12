@@ -1,0 +1,214 @@
+.cars-page{
+background:#f5f7fa;
+min-height:100vh;
+padding:50px 8%;
+}
+.cars-page h1{
+text-align:center;
+color:#1E3C72;
+font-size:42px;
+margin-bottom:30px;
+}
+.filters{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:15px;
+margin-bottom:25px;
+}
+.filters button{
+padding:12px 24px;
+border:none;
+border-radius:30px;
+background:#ffffff;
+color:#1E3C72;
+font-size:15px;
+font-weight:600;
+cursor:pointer;
+box-shadow:0 4px 10px rgba(0,0,0,.08);
+transition:.3s;
+}
+.filters button:hover{
+background:#2A5298;
+color:white;
+}
+.filters .active{
+background:#1E3C72;
+color:white;
+}
+.count{
+text-align:center;
+color:#666;
+margin-bottom:40px;
+font-size:15px;
+}
+.cars-grid{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(340px,340px));
+justify-content:center;
+gap:30px;
+}
+.car-card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.35s;
+}
+.car-card:hover{
+transform:translateY(-8px);
+}
+.car-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+.car-info{
+padding:22px;
+}
+.top{
+display:flex;
+justify-content:space-between;
+align-items:flex-start;
+margin-bottom:10px;
+}
+.top h2{
+color:#1E3C72;
+font-size:22px;
+}
+.right-side{
+display:flex;
+flex-direction:column;
+align-items:flex-end;
+}
+.rating{
+display:block;
+background:#FFF4CC;
+color:#FF9800;
+padding:6px 12px;
+border-radius:30px;
+font-size:14px;
+font-weight:bold;
+margin-bottom:8px;
+}
+.heart{
+font-size:22px;
+cursor:pointer;
+line-height:1;
+}
+.type{
+display:inline-block;
+margin-bottom:18px;
+padding:6px 14px;
+border-radius:8px;
+background:#E8F0FE;
+color:#1E3C72;
+font-size:13px;
+font-weight:600;
+}
+.specs{
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:10px;
+color:#666;
+margin-bottom:25px;
+font-size:14px;
+}
+.status{
+width:max-content;
+padding:8px 18px;
+border-radius:30px;
+font-weight:bold;
+margin:12px 0;
+}
+.status.available{
+background:#d4edda;
+color:#198754;
+box-shadow:0 5px 15px rgba(25,135,84,.2);
+}
+.status.booked{
+background:#f8d7da;
+color:#dc3545;
+box-shadow:0 5px 15px rgba(220,53,69,.2);
+}
+.booked-msg{
+background:#fff3cd;
+color:#856404;
+padding:12px;
+border-radius:15px;
+font-weight:bold;
+margin-top:15px;
+}
+.bottom{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+.bottom h3{
+color:#1E3C72;
+font-size:26px;
+}
+.bottom small{
+font-size:15px;
+color:#666;
+}
+.bottom button{
+border:none;
+background:#1E3C72;
+color:white;
+padding:12px 24px;
+border-radius:30px;
+cursor:pointer;
+font-size:15px;
+font-weight:bold;
+transition:.3s;
+}
+.bottom button:hover{
+background:#2A5298;
+}
+@media(max-width:900px){
+.cars-page{
+padding:30px 20px;
+}
+.cars-page h1{
+font-size:34px;
+}
+.cars-grid{
+grid-template-columns:1fr;
+}
+.top{
+flex-direction:column;
+align-items:flex-start;
+gap:10px;
+}
+.right-side{
+align-items:flex-start;
+}
+.bottom{
+flex-direction:column;
+align-items:flex-start;
+gap:20px;
+}
+.bottom button{
+width:100%;
+}
+}
+@media(max-width:500px){
+.filters{
+gap:10px;
+}
+.filters button{
+padding:10px 16px;
+font-size:13px;
+}
+.car-card img{
+height:190px;
+}
+.specs{
+flex-direction:column;
+}
+.bottom h3{
+font-size:22px;
+}
+}

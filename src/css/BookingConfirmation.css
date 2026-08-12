@@ -1,0 +1,89 @@
+.booking-page{
+min-height:100vh;
+background:#f5f7fa;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:50px;
+}
+.booking-card{
+width:550px;
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+text-align:center;
+}
+.success-icon{
+width:90px;
+height:90px;
+margin:auto;
+background:#4CAF50;
+color:white;
+font-size:45px;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+margin-bottom:20px;
+}
+.booking-card h1{
+color:#1E3C72;
+margin-bottom:10px;
+}
+.booking-card p{
+color:#666;
+margin-bottom:30px;
+}
+.details{
+margin-top:20px;
+}
+.row{
+display:flex;
+justify-content:space-between;
+padding:15px 0;
+border-bottom:1px solid #eee;
+}
+.row span{
+color:#666;
+}
+.row strong{
+color:#222;
+}
+.total{
+font-size:20px;
+font-weight:bold;
+color:#1E3C72;
+}
+.home-btn{
+margin-top:35px;
+width:100%;
+padding:15px;
+background:#1E3C72;
+color:white;
+border:none;
+border-radius:10px;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+}
+.home-btn:hover{
+background:#2A5298;
+}
+.no-booking{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:#f5f7fa;
+}
+.no-booking button{
+margin-top:20px;
+padding:14px 30px;
+background:#1E3C72;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}

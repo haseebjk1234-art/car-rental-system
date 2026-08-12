@@ -1,0 +1,31 @@
+.home{
+width:100%;
+background:#f5f7fa;
+}
+section{
+padding:80px 8%;
+}
+.section-title{
+text-align:center;
+color:#1E3C72;
+font-size:40px;
+margin-bottom:15px;
+font-weight:700;
+}
+.section-subtitle{
+text-align:center;
+color:#666;
+font-size:16px;
+margin-bottom:50px;
+}
+@media(max-width:768px){
+section{
+padding:60px 20px;
+}
+.section-title{
+font-size:30px;
+}
+.section-subtitle{
+font-size:14px;
+}
+}
